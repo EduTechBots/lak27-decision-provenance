@@ -60,7 +60,7 @@ If you have lawfully obtained the exact original snapshots `jla.json` and `lak.j
 python analysis/reproduce.py --abstract-dir /path/to/private/snapshots --out /tmp/lak27-filter-check
 ```
 
-The original GPT and Gemini code labels, run metadata, and numeric page locators are available; the complete original response bodies and evidence passages are not redistributed. The archived per-item four-gram overlap scores allow reaggregation of the reported text-match percentages, not a fresh verification against the source text. The early failed notebook run is represented by its archived triage decisions, not a complete raw rerunnable export. The optional API notebook preserves the original experimental code with outputs removed; it uses lawfully accessed source PDFs and local credentials. A new run can differ and incur charges. Never commit its raw outputs or source PDFs. The DOI and PDF digest manifest identifies the input articles.
+The original GPT and Gemini code labels, run metadata, and numeric page locators are available; the complete original response bodies and evidence passages are not redistributed. The archived per-item four-gram overlap scores allow reaggregation of the reported text-match percentages, not a fresh verification against the source text. The early failed notebook run is represented by its archived triage decisions, not a complete raw rerunnable export. The optional API notebook preserves the original experimental code with outputs removed; it uses lawfully accessed source PDFs and local credentials. A new run can differ and incur charges. Never commit its raw outputs or source PDFs. The bibliographic index identifies the input articles. Source-PDF paths and digests are omitted from this public export.
 
 The final primary coding is an author-adjudicated reference, not an independent gold standard. Agreement does not establish validity. The API prompt's contextual-attribution rule and OPEN wording differ from, or are in tension with, other decision rules; the exact historical prompt is retained rather than retrospectively corrected. See the article and `docs/REVISION_HISTORY.md` for the limitations of the directional, non-blinded adjudication, timing/authority inferences and reversal examples. The earlier protocol describes the planned study, including registration and calibration arrangements that were not carried out as planned; consult the final manuscript for the actual procedure.
 
@@ -74,7 +74,7 @@ The final primary coding is an author-adjudicated reference, not an independent 
 | `coding/coding_changes.csv`, `coding/decision_register.csv` | 22 changed labels across v7 → v8.1 → v8.2 → v8.3, with a record of adjudications and paraphrased rationales |
 | `coding/protocol_v1.2.md` | Historical written protocol, with original note that it was not registered |
 | `corpus/records.csv`, `corpus/filter_spec.json`, `corpus/korpus.py` | Metadata, archived filter outcomes, exact regex/seed and harvesting implementation |
-| `model_coding/` | Exact API prompt, output-free notebook, DOI/PDF manifest, model labels and run metadata |
+| `model_coding/` | Exact API prompt, output-free notebook, bibliographic index, model labels and run metadata |
 | `human_validation/` | Historical human coding and adjudication labels, original coder instrument and search guide |
 | `historical/` | Frozen v7/v8.1/v8.2 labels, numerical quote audit and failed-run triage |
 | `analysis/` | Public offline replay and figure generation |

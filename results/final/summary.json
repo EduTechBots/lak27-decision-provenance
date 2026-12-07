@@ -1,0 +1,237 @@
+{
+  "source_coding": "coding/primary_coding_final.csv",
+  "n_articles": 31,
+  "filter": {
+    "post_deduplication_records": 908,
+    "hits": 56,
+    "rejects": 852,
+    "missing_abstracts_at_harvest": 0,
+    "candidate_identifiers_match": true,
+    "control_identifiers_match": true,
+    "actual_regex_replayed": false
+  },
+  "screening_stage_1": {
+    "MISSING_SOURCE_CELL": 5,
+    "exclude": 21,
+    "include": 30
+  },
+  "screening_stage_2": {
+    "MISSING_SOURCE_CELL": 21,
+    "exclude": 4,
+    "include": 31
+  },
+  "control": {
+    "sample_n": 100,
+    "decisions": {
+      "MISSING_SOURCE_CELL": 50,
+      "exclude": 50
+    },
+    "exact_two_sided_95_upper_for_0_of_50": 0.07112173646419762
+  },
+  "primary_counts": {
+    "C5_measure_type": {
+      "ADMINISTRATIVE": 3,
+      "ASSESSMENT": 4,
+      "BEHAVIOURAL": 5,
+      "ILO": 4,
+      "NONE": 3,
+      "NOT REPORTED": 7,
+      "SELF-REPORT": 5
+    },
+    "C5_open": {
+      "AMBIGUOUS": 4,
+      "FIXED": 9,
+      "NOT REPORTED": 8,
+      "OPEN": 10
+    },
+    "C5_auth": {
+      "EXTERNAL": 2,
+      "NOT REPORTED": 8,
+      "RESEARCHER": 11,
+      "SHARED": 9,
+      "STAKEHOLDER": 1
+    },
+    "C5_rev": {
+      "ADJUSTED": 1,
+      "NONE": 27,
+      "NOT REPORTED": 3
+    },
+    "C7_open": {
+      "AMBIGUOUS": 2,
+      "FIXED": 7,
+      "NOT REPORTED": 15,
+      "OPEN": 7
+    },
+    "C7_auth": {
+      "EXTERNAL": 3,
+      "NOT REPORTED": 14,
+      "RESEARCHER": 6,
+      "SHARED": 3,
+      "STAKEHOLDER": 5
+    },
+    "C7_rev": {
+      "ADJUSTED": 1,
+      "NONE": 23,
+      "NOT REPORTED": 7
+    }
+  },
+  "attribution_yes": {
+    "C1": 3,
+    "C2": 4,
+    "C3": 20,
+    "C4": 4,
+    "C5": 23,
+    "C6": 19,
+    "C7": 17,
+    "C8": 1
+  },
+  "C1_C2_audit": {
+    "seed": 20260920,
+    "sample_identifiers_match": true,
+    "eligible_articles_both_raw_negative": 28,
+    "sampled_articles": [
+      "LAK27-008",
+      "LAK27-014",
+      "LAK27-022",
+      "LAK27-024",
+      "LAK27-026",
+      "LAK27-035",
+      "LAK27-038",
+      "LAK27-041"
+    ],
+    "manual_decisions": 16,
+    "changed_cells": [
+      [
+        "LAK27-008",
+        "C1",
+        "nie",
+        "tak"
+      ],
+      [
+        "LAK27-008",
+        "C2",
+        "nie",
+        "tak"
+      ],
+      [
+        "LAK27-026",
+        "C2",
+        "nie",
+        "tak"
+      ]
+    ],
+    "articles_changed": 2
+  },
+  "C7_authority_present_but_binary_no": [],
+  "missing_primary_cells": [],
+  "reversal_by_commitment": {
+    "C5_rev": [],
+    "C7_rev": []
+  },
+  "agreement": {
+    "GPT_vs_primary_raw_labels": {
+      "matches": 159,
+      "denominator": 372,
+      "proportion": 0.4274193548387097
+    },
+    "GPT_vs_primary_merged_reversal": {
+      "matches": 195,
+      "denominator": 372,
+      "proportion": 0.5241935483870968
+    },
+    "Gemini_vs_primary_raw_labels": {
+      "matches": 136,
+      "denominator": 372,
+      "proportion": 0.3655913978494624
+    },
+    "Gemini_vs_primary_merged_reversal": {
+      "matches": 166,
+      "denominator": 372,
+      "proportion": 0.44623655913978494
+    },
+    "GPT_vs_Gemini_raw_labels": {
+      "matches": 261,
+      "denominator": 372,
+      "proportion": 0.7016129032258065
+    },
+    "GPT_vs_Gemini_merged_reversal": {
+      "matches": 270,
+      "denominator": 372,
+      "proportion": 0.7258064516129032
+    }
+  },
+  "lead_author_verification": {
+    "MISSING_SOURCE_CELL": 140,
+    "POTWIERDZAM": 77
+  },
+  "shared_model_disagreement_adjudication": {
+    "niejednoznaczne": 1,
+    "racja kodowania pierwotnego": 20
+  },
+  "human_disagreement_classification": {
+    "blad kodera": 9,
+    "niejednoznacznosc tekstu": 3,
+    "wada kodeksu": 5
+  },
+  "early_notebook_triage": {
+    "MISSING_SOURCE_CELL": 17,
+    "racja Claude": 5
+  },
+  "shared_disagreement_current_disposition": {
+    "ambiguous": 1,
+    "models": 1,
+    "primary": 19
+  },
+  "model_metadata": {
+    "gpt": {
+      "n": 31,
+      "model_reported": [
+        "openai/gpt-5.6-sol-pro"
+      ],
+      "effort": [
+        "high"
+      ],
+      "pdf_engine": [
+        "native"
+      ],
+      "median_prompt_tokens": 113238,
+      "max_prompt_tokens": 355846
+    },
+    "gemini": {
+      "n": 31,
+      "model_reported": [
+        "google/gemini-2.5-pro"
+      ],
+      "effort": [
+        "high"
+      ],
+      "pdf_engine": [
+        "native"
+      ],
+      "median_prompt_tokens": 4277,
+      "max_prompt_tokens": 8405
+    }
+  },
+  "stored_rounded_quote_shares": {
+    "gpt": {
+      "n_articles_with_share": 30,
+      "mean_per_article": 0.5813333333333334
+    },
+    "gemini": {
+      "n_articles_with_share": 31,
+      "mean_per_article": 0.6916129032258065
+    }
+  },
+  "archived_quote_match_reaggregation": {
+    "gpt": {
+      "mean_per_article": 0.5804761904761905,
+      "pooled_share": 0.5792682926829268,
+      "items": 164
+    },
+    "gemini": {
+      "mean_per_article": 0.6918586789554532,
+      "pooled_share": 0.6892655367231638,
+      "items": 177
+    }
+  }
+}

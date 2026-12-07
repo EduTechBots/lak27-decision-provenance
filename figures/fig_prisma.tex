@@ -1,0 +1,32 @@
+% Editable PRISMA-style flow diagram (TikZ). Edit numbers directly in the nodes.
+% Requires in the preamble: \usepackage{tikz} \usetikzlibrary{positioning,arrows.meta}
+\resizebox{.74\linewidth}{!}{%
+\begin{tikzpicture}[
+  node distance=5mm and 8mm,
+  box/.style={draw=black!70, rounded corners=1pt, fill=#1, align=flush center,
+              text width=5.6cm, minimum height=10mm, font=\footnotesize, inner sep=3pt},
+  box/.default={blue!4},
+  arr/.style={-{Stealth[length=2mm]}, draw=black!70, thick}
+]
+% --- Identification
+\node[box] (dblp) {LAK proceedings 2019--2026\\ via DBLP \quad ($n = 648$)};
+\node[box, right=of dblp] (oa) {\emph{Journal of Learning Analytics}, vols.\ 6--13\\ via OpenAlex \quad ($n = 261$)};
+\node[box, below=8mm of $(dblp.south)!0.5!(oa.south)$] (harv) {Records harvested ($n = 909$)\\ abstracts retrieved for all records};
+\node[box, below=of harv] (scr) {Records screened by claim filter ($n = 908$)\\ 1 journal catalogue record removed};
+% --- Screening: two branches
+\node[box=green!6, below left=8mm and -26mm of scr] (cand) {Filter hits: candidates ($n = 56$)};
+\node[box=orange!8, below right=8mm and -26mm of scr] (rej) {Filter rejects ($n = 852$)};
+\node[box=green!6, below=of cand] (ta) {Title--abstract screening\\ included 30 \;$\cdot$\; excluded 21 \;$\cdot$\; deferred 5};
+\node[box=orange!8, below=of rej] (ctrl) {Control sample drawn ($n = 100$)\\ screened by the author ($n = 50$)};
+\node[box=green!6, below=of ta] (ft) {Full texts assessed ($n = 35$)\\ excluded 4};
+\node[box=orange!8, below=of ctrl] (miss) {Eligible records found ($n = 0$)\\ 95\% CI for miss rate 0--7.1\%};
+\node[box=green!12, below=of ft, font=\footnotesize\bfseries] (inc) {Articles retained and coded ($n = 31$)};
+% --- Arrows
+\draw[arr] (dblp.south) -- ++(0,-3mm) -| (harv.north);
+\draw[arr] (oa.south) -- ++(0,-3mm) -| (harv.north);
+\draw[arr] (harv) -- (scr);
+\draw[arr] (scr.south) -- ++(0,-3mm) -| (cand.north);
+\draw[arr] (scr.south) -- ++(0,-3mm) -| (rej.north);
+\draw[arr] (cand) -- (ta);  \draw[arr] (ta) -- (ft);  \draw[arr] (ft) -- (inc);
+\draw[arr] (rej) -- (ctrl); \draw[arr] (ctrl) -- (miss);
+\end{tikzpicture}}

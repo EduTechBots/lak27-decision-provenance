@@ -1,0 +1,18 @@
+record_id,variable,historical_primary,second_coder,classification
+LAK27-001,typ miary sukcesu (C5),BEHAVIOURAL,ILO,niejednoznacznosc tekstu
+LAK27-001,odwrocenie decyzji,NONE,ADJUSTED,blad kodera
+LAK27-003,wladza nad wdrozeniem (C7),RESEARCHER,NOT REPORTED,blad kodera
+LAK27-003,odwrocenie decyzji,NONE,NOT REPORTED,blad kodera
+LAK27-006,typ miary sukcesu (C5),BEHAVIOURAL,ASSESSMENT,niejednoznacznosc tekstu
+LAK27-006,odwrocenie decyzji,NONE,ADJUSTED,blad kodera
+LAK27-017,typ miary sukcesu (C5),NOT REPORTED,NONE,wada kodeksu
+LAK27-017,wladza nad wdrozeniem (C7),STAKEHOLDER,NOT REPORTED,blad kodera
+LAK27-017,odwrocenie decyzji,REVERSED,ADJUSTED,blad kodera
+LAK27-019,wladza nad wdrozeniem (C7),NOT REPORTED,RESEARCHER,niejednoznacznosc tekstu
+LAK27-019,odwrocenie decyzji,NONE,NOT REPORTED,wada kodeksu
+LAK27-026,odwrocenie decyzji,NONE,NOT REPORTED,wada kodeksu
+LAK27-037,typ miary sukcesu (C5),ADMINISTRATIVE,NONE,blad kodera
+LAK27-037,wladza nad wdrozeniem (C7),NOT REPORTED,EXTERNAL,blad kodera
+LAK27-037,odwrocenie decyzji,NONE,NOT REPORTED,wada kodeksu
+LAK27-045,wladza nad wdrozeniem (C7),EXTERNAL,STAKEHOLDER,blad kodera
+LAK27-045,odwrocenie decyzji,NONE,NOT REPORTED,wada kodeksu

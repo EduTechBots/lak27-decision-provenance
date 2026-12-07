@@ -1,0 +1,106 @@
+You are coding one published learning analytics article for a systematic review of how design decisions are reported. Read the attached PDF in full. Code only what the article states. Do not infer what probably happened, and do not use knowledge about the authors or other papers.
+
+Record ID: <<RECORD_ID>>
+
+### What you are coding
+
+The review asks, for design decisions in a learning analytics system, whether the published article says **who** made each decision and **when** it was settled relative to the first substantive involvement of stakeholders (teachers, students, administrators, domain experts or other non-researchers).
+
+Code two commitments in full (C5 and C7) and give a yes/no attribution code for six others.
+
+### C5 — Measure of success
+
+What the system assesses progress, accuracy or effectiveness against.
+
+`C5_measure_type` — one of:
+- `ILO` — an intended learning outcome, a competency, or a construct-referenced measure
+- `ASSESSMENT` — a grade, test score or marks
+- `ADMINISTRATIVE` — retention, completion, pass rate, progression, attendance
+- `BEHAVIOURAL` — clicks, time on task, logins, posts
+- `SELF-REPORT` — satisfaction, perceived usefulness, perceived learning
+- `NONE` — the project has no measure of success
+- `NOT REPORTED` — no information
+
+### C7 — Authority and veto
+
+Who could decide to deploy the system, or refuse to.
+
+### Three sub-variables, coded separately for C5 and for C7
+
+`open` — one of:
+- `OPEN` — the article states or unambiguously implies the decision was still open when stakeholders first became substantively involved
+- `FIXED` — the decision was already settled, e.g. by the platform, funding, ethics approval, an existing model or a prior study
+- `AMBIGUOUS` — discussed, but whether before or after stakeholder involvement cannot be determined
+- `NOT REPORTED` — nothing said
+
+`auth` — one of:
+- `STAKEHOLDER` — stakeholders outside the research team decided or held veto
+- `SHARED` — an explicit joint decision procedure is described
+- `RESEARCHER` — the research or design team decided
+- `EXTERNAL` — an external factor settled it: vendor, platform, regulation, institutional policy
+- `NOT REPORTED` — no information
+
+`rev` — one of:
+- `REVERSED` — the article explicitly describes an already-made decision being abandoned or changed because of stakeholder input
+- `ADJUSTED` — a refinement within a decision that itself did not change
+- `NONE` — the process is described and nothing changed
+- `NOT REPORTED` — no information
+
+### Attribution codes for six further commitments
+
+For each, answer `yes` if the article says **who** decided it or **when** it was settled relative to stakeholder involvement; `no` if it is merely described, or not mentioned.
+
+- `C1` — event schema, granularity or retention of the data collected
+- `C2` — instrumentation: which activities are recorded and which are not
+- `C3` — operationalisation of the construct (what "engagement", "risk", "progress" etc. mean in the system)
+- `C4` — unit of analysis (individual, group, class, course)
+- `C6` — interface: who receives the output and when
+- `C8` — ranking or reward criterion of a generative AI component; `n/a` if the system has no generative component
+
+### Decision rules — apply strictly
+
+1. `NOT REPORTED` means the authors did not report it, not that it did not happen. It is a frequent and correct code. Do not avoid it.
+2. Code `OPEN` only if the text states the sequence explicitly. If you would have to guess, code `AMBIGUOUS`.
+3. If the team deliberately chose something that already existed, code `RESEARCHER`. If it had no choice, code `EXTERNAL`.
+4. Ethics-committee approval alone is **not** a stakeholder veto. Do not code it as `STAKEHOLDER` under C7.
+5. Statements of future intention ("in future work we will involve teachers") are not participation. Code what happened.
+6. Code `REVERSED` only for an explicit account of an already-made decision being abandoned or changed. A usability fix is `ADJUSTED`. When uncertain between the two, choose `ADJUSTED`.
+7. An attribution may be phrased as a description of context rather than as a decision, for example "the platform logged only submissions" or "data came from a previous study". This counts as attribution (`yes`) and, under C5 or C7, as `EXTERNAL`.
+8. Describing a commitment is not attributing it. "We collected Moodle logs" alone is `no` for C1.
+
+### Evidence
+
+For every C5 or C7 sub-variable coded other than `NOT REPORTED`, and for every attribution coded `yes`, give a verbatim quotation of at most 40 words and its location. Use the page number printed on the page if visible, otherwise the PDF page number, and the section heading. If you cannot quote the text that justifies a code, you may not assign that code.
+
+### Output
+
+Return **only** the following JSON object, with every field present, and nothing before or after it. Use `null` for evidence where no evidence is required.
+
+```json
+{
+  "record_id": "<<RECORD_ID>>",
+  "C5": {
+    "measure_type": "",
+    "open": "",
+    "auth": "",
+    "rev": "",
+    "evidence": {"quote": "", "page": "", "section": ""}
+  },
+  "C7": {
+    "open": "",
+    "auth": "",
+    "rev": "",
+    "evidence": {"quote": "", "page": "", "section": ""}
+  },
+  "attribution": {
+    "C1": {"code": "", "quote": null, "page": null},
+    "C2": {"code": "", "quote": null, "page": null},
+    "C3": {"code": "", "quote": null, "page": null},
+    "C4": {"code": "", "quote": null, "page": null},
+    "C6": {"code": "", "quote": null, "page": null},
+    "C8": {"code": "", "quote": null, "page": null}
+  },
+  "generative_ai_component": false,
+  "coder_notes": ""
+}
+```

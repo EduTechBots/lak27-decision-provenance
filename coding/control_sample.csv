@@ -1,0 +1,101 @@
+record_id,title,doi_or_url,decision
+KTRL-001,Are You Talking to Me?: Multi-Dimensional Language Analysis of Explanations during Reading,10.1145/3303772.3303835,exclude
+KTRL-002,Differences in Student Trajectories via Filtered Time Series Analysis in an Immersive Virtual World,10.1145/3303772.3303832,exclude
+KTRL-003,"Exploring Learner Engagement Patterns in Teach-Outs Using Topic, Sentiment and On-topicness to Reflect on Pedagogy",10.1145/3303772.3303836,exclude
+KTRL-004,Exploring Programming Semantic Analytics with Deep Learning Models,10.1145/3303772.3303823,exclude
+KTRL-005,"Learning analytics at the intersections of student trust, disclosure and benefit",10.1145/3303772.3303796,exclude
+KTRL-006,Reliable Deep Grade Prediction with Uncertainty Estimation,10.1145/3303772.3303802,exclude
+KTRL-007,"Technologies for automated analysis of co-located, real-life, physical learning spaces: Where are we now?",10.1145/3303772.3303811,exclude
+KTRL-008,The Impact of Student Opt-Out on Educational Predictive Models,10.1145/3303772.3303809,exclude
+KTRL-009,user2code2vec: Embeddings for Profiling Students Based on Distributional Representations of Source Code,10.1145/3303772.3303813,exclude
+KTRL-010,Complementing educational recommender systems with open learner models,10.1145/3375462.3375520,exclude
+KTRL-011,Disciplinary differences in blended learning design: a network analytic study,10.1145/3375462.3375488,exclude
+KTRL-012,How good is my feedback?: a content analysis of written feedback,10.1145/3375462.3375477,exclude
+KTRL-013,Let&apos;s shine together!: a comparative study between learning analytics and educational data mining,10.1145/3375462.3375500,exclude
+KTRL-014,Moments of Confusion in Simulation-Based Learning Environments,10.18608/jla.2020.73.9,exclude
+KTRL-015,Multimodal Learning Analytics to Inform Learning Design: Lessons Learned from Computing Education,10.18608/jla.2020.73.7,exclude
+KTRL-016,Predicting student performance in interactive online question pools using mouse interaction features,10.1145/3375462.3375521,exclude
+KTRL-017,R2DE: a NLP approach to estimating IRT parameters of newly generated questions,10.1145/3375462.3375517,exclude
+KTRL-018,Supporting actionable intelligence: reframing the analysis of observed study strategies,10.1145/3375462.3375474,exclude
+KTRL-019,The privacy paradox and its implications for learning analytics,10.1145/3375462.3375536,exclude
+KTRL-020,Towards automatic content analysis of social presence in transcripts of online discussions,10.1145/3375462.3375495,exclude
+KTRL-021,iSENS: an integrated approach to combining epistemic and social network analyses,10.1145/3375462.3375505,exclude
+KTRL-022,Analyzing and Visualizing Learning Data: A System Designer's Perspective,10.18608/jla.2021.7345,exclude
+KTRL-023,Clickstream Knowledge Tracing: Modeling How Students Answer Interactive Online Questions,10.1145/3448139.3448149,exclude
+KTRL-024,Collaboration Analytics Need More Comprehensive Models and Methods: An Opinion Paper,10.18608/jla.2021.7288,exclude
+KTRL-025,"De-identification is Insufficient to Protect Student Privacy, or – What Can a Field Trip Reveal?",10.18608/jla.2021.7353,exclude
+KTRL-026,Examining the Links between Log Data and Reflective Problem-solving Practices in An Interactive Task,10.1145/3448139.3448193,exclude
+KTRL-027,More Than Figures on Your Laptop: (Dis)trustful Implementation of Learning Analytics,10.18608/jla.2021.7379,exclude
+KTRL-028,Theory-based learning analytics to explore student engagement patterns in a peer review activity,10.1145/3448139.3448158,exclude
+KTRL-029,Using Clickstream Data Mining Techniques to Understand and Support First-Generation College Students in an Online Chemistry Course,10.1145/3448139.3448169,exclude
+KTRL-030,What Makes Learning Analytics Research Matter,10.18608/jla.2021.7647,exclude
+KTRL-031,A novel video recommendation system for algebra: An effectiveness evaluation study,10.1145/3506860.3506906,exclude
+KTRL-032,Causal Inference and Bias in Learning Analytics,10.18608/jla.2022.7577,exclude
+KTRL-033,Detecting Impasse During Collaborative Problem Solving with Multimodal Learning Analytics,10.1145/3506860.3506865,exclude
+KTRL-034,Effects of Internal and External Conditions on Strategies of Self-regulated Learning: A Learning Analytics Study,10.1145/3506860.3506972,exclude
+KTRL-035,Game Learning Analytics:,10.18608/jla.2022.7633,exclude
+KTRL-036,Modelling Co-located Team Communication from Voice Detection and Positioning Data in Healthcare Simulation,10.1145/3506860.3506935,exclude
+KTRL-037,Towards a Pragmatic and Theory-Driven Framework for Multimodal Collaboration Feedback,10.1145/3506860.3506898,exclude
+KTRL-038,"Video Features, Engagement, and Patterns of Collective Attention Allocation",10.18608/jla.2022.7421,exclude
+KTRL-039,Aligning the Goals of Learning Analytics with its Research Scholarship,10.18608/jla.2023.8197,exclude
+KTRL-040,Instructor-in-the-Loop Exploratory Analytics to Support Group Work,10.1145/3576050.3576093,exclude
+KTRL-041,Lost in Translation: Determining the Generalizability of Temporal Models across Course Contexts,10.1145/3576050.3576092,exclude
+KTRL-042,METS: Multimodal Learning Analytics of Embodied Teamwork Learning,10.1145/3576050.3576076,exclude
+KTRL-043,Using submission log data to investigate novice programmers&apos; employment of debugging strategies,10.1145/3576050.3576094,exclude
+KTRL-044,A Closer Look at Instructor Use and Sensemaking Processes of Analytics Dashboards,10.18608/jla.2024.7961,exclude
+KTRL-045,A Fair Clustering Approach to Self-Regulated Learning Behaviors in a Virtual Learning Environment,10.1145/3636555.3636863,exclude
+KTRL-046,Analyzing Students Collaborative Problem-Solving Behaviors in Synergistic STEM+C Learning,10.1145/3636555.3636912,exclude
+KTRL-047,Automating Human Tutor-Style Programming Feedback: Leveraging GPT-4 Tutor Model for Hint Generation and GPT-3.5 Student Model for Hint Validation,10.1145/3636555.3636846,exclude
+KTRL-048,Bridging Learnersourcing and AI: Exploring the Dynamics of Student-AI Collaborative Feedback Generation,10.1145/3636555.3636853,exclude
+KTRL-049,Computational Modeling of Collaborative Discourse to Enable Feedback and Reflection in Middle School Classrooms,10.1145/3636555.3636917,exclude
+KTRL-050,Demonstrating the impact of study regularity on academic success using learning analytics,10.1145/3636555.3636845,exclude
+KTRL-051,Edulyze: Learning Analytics for Real-World Classrooms at Scale,10.18608/jla.2024.8367,
+KTRL-052,Gaining Insights into Course Difficulty Variations Using Item Response Theory,10.1145/3636555.3636902,
+KTRL-053,Implementing Learning Analytics in Norway,10.18608/jla.2024.8241,
+KTRL-054,Kattis vs ChatGPT: Assessment and Evaluation of Programming Tasks in the Age of Artificial Intelligence,10.1145/3636555.3636882,
+KTRL-055,Measurement of Self-regulated Learning: Strategies for mapping trace data to learning processes and downstream analysis implications: 0000-0001-7672-4636,10.1145/3636555.3636915,
+KTRL-056,Novice programmers inaccurately monitor the quality of their work and their peers&apos; work in an introductory computer science course,10.1145/3636555.3636848,
+KTRL-057,Predicting challenge moments from students&apos; discourse: A comparison of large language models to other natural language processing approaches,10.1145/3636555.3636905,
+KTRL-058,Reproducing Predictive Learning Analytics in CS1,10.18608/jla.2024.7979,
+KTRL-059,Skills and Competencies for Thriving in the Age of Generative AI:,10.18608/jla.2024.8779,
+KTRL-060,Towards Comprehensive Monitoring of Graduate Attribute Development: A Learning Analytics Approach in Higher Education,10.1145/3636555.3636852,
+KTRL-061,Uncovering Engagement Profiles of Young Learners in K–8 Education through Learning Analytics,10.18608/jla.2024.8133,
+KTRL-062,Use of Learning Analytics in K–12 Mathematics Education,10.18608/jla.2024.8299,
+KTRL-063,Using Multimodal Learning Analytics to Examine Learners&apos; Responses to Different Types of Background Music during Reading Comprehension,10.1145/3636555.3636854,
+KTRL-064,A Cross-Cultural Confusion Model for Detecting and Evaluating Students&apos; Confusion In a Large Classroom,10.1145/3706468.3706528,
+KTRL-065,A Novel Approach to Scalable and Automatic Topic-Controlled Question Generation in Education,10.1145/3706468.3706487,
+KTRL-066,Analytics of Temporal Patterns of Self-regulated Learners: A Time Series Approach,10.1145/3706468.3706504,
+KTRL-067,Applying IRT to Distinguish Between Human and Generative AI Responses to Multiple-Choice Assessments,10.1145/3706468.3706490,
+KTRL-068,Beyond Final Products: Multi-Dimensional Essay Scoring Using Keystroke Logs and Deep Learning,10.1145/3706468.3706548,
+KTRL-069,Creating Artificial Students that Never Existed: Leveraging Large Language Models and CTGANs for Synthetic Data Generation,10.1145/3706468.3706523,
+KTRL-070,"Decoding Learning Design Decisions: A Cluster Analysis of 12, 749 Teaching and Learning Activities",10.1145/3706468.3706520,
+KTRL-071,Examining the Interplay of Gaze and Verbal Interactions in Socially Shared Regulation of Learning,10.18608/jla.2025.8661,
+KTRL-072,Exploring Automated Assessment of Primary Students’ Creativity in a Flow-Based Music Programming Environment,10.18608/jla.2025.8835,
+KTRL-073,Exploring Eye-tracking Features to Understand Students&apos; Sensemaking of Learning Analytics Dashboards,10.1145/3706468.3706543,
+KTRL-074,Fostering Human Agency in Age of AI,10.18608/jla.2025.9485,
+KTRL-075,Learning Analytics for Early Identification of At-Risk Students and Feedback Intervention,10.18608/jla.2025.8735,
+KTRL-076,Students’ Perceptions of Generative AI-Powered Learning Analytics in the Feedback Process,10.18608/jla.2025.8609,
+KTRL-077,Towards Better Course Recommendations: Integrating Multi-Perspective Meta-Paths and Knowledge Graphs,10.1145/3706468.3706486,
+KTRL-078,"Transition Network Analysis: A Novel Framework for Modeling, Visualizing, and Identifying the Temporal Patterns of Learners and Learning Processes",10.1145/3706468.3706513,
+KTRL-079,Unveiling Accuracy-Fairness Trade-Offs,10.18608/jla.2025.8543,
+KTRL-080,Utilizing Multimodal Large Language Models for Video Analysis of Posture in Studying Collaborative Learning,10.18608/jla.2025.8595,
+KTRL-081,XAI Reveals the Causes of Attention Deficit Hyperactivity Disorder (ADHD) Bias in Student Performance Prediction,10.1145/3706468.3706521,
+KTRL-082,A Novel Approach to Evaluating the Effectiveness of Large Language Models for Multimodal Analysis of Embodied Learning in Classrooms,10.1145/3785022.3785109,
+KTRL-083,Capturing Professional Skill Development: A Curriculum Analytics Approach,10.1145/3785022.3785118,
+KTRL-084,Emotions in Action: How Students&apos; Regulatory Responses Shape Learning,10.1145/3785022.3785039,
+KTRL-085,Evaluating 21st-Century Competencies in Postsecondary Curricula with Large Language Models,10.18608/jla.2026.9127,
+KTRL-086,Evaluating Large Language Model Feedback to Support Teacher Professional Vision: Prompting Strategies and Pre-service Teacher Engagement,10.1145/3785022.3785055,
+KTRL-087,Examining Student Interactions with a Pedagogical AI-Assistant for Essay Writing and their Impact on Students&apos; Writing Quality,10.1145/3785022.3785048,
+KTRL-088,Expanding Design Heuristics for Supporting Impasse-Driven Learning in a Puzzle Video Game Using a Problem-Solving Framework and Multimodal Network Models,10.1145/3785022.3785081,
+KTRL-089,"Fifteen Years of Learning Analytics Research: Topics, Trends, and Challenges",10.1145/3785022.3785131,
+KTRL-090,Learning Analytics for Assessment Preparation: Constructing Graphs to Guide Higher-Order Question Generation,10.1145/3785022.3785091,
+KTRL-091,Modeling Programming Skills with Source Code Embeddings for Context-aware Exercise Recommendation,10.1145/3785022.3785110,
+KTRL-092,Productive Discussion Moves in Groups Addressing Controversial Issues,10.1145/3785022.3785111,
+KTRL-093,Read the Room or Lead the Room: Understanding Socio-Cognitive Dynamics in Human-AI Teaming,10.1145/3785022.3785121,
+KTRL-094,Scaling Teacher Professional Learning Through Automated Feedback: An Evaluation in K-12 Classrooms,10.1145/3785022.3785097,
+KTRL-095,The Role of LLM-Powered Conversational Agents in Supporting Inquiry in a Narrative-Centered Learning Environment: A Learning Analytics Study,10.1145/3785022.3785103,
+KTRL-096,The StudyChat Dataset: Analyzing Student Dialogues With ChatGPT in an Artificial Intelligence Course,10.1145/3785022.3785029,
+KTRL-097,Toward Reliable Estimation of Algorithmic Bias for Minority Groups,10.18608/jla.2026.9001,
+KTRL-098,When LLMs Fall Short in Deductive Coding: Model Comparisons and Human-AI Collaboration Workflow Design,10.1145/3785022.3785130,
+KTRL-099,"Who Benefits from Using Intelligent Tutoring Systems, and How Much Use is Optimal? Examining the Effects of School Socioeconomic Status and Intelligent Tutoring System Use on Student Mathematics Learning Outcomes in Australian High Schools",10.1145/3785022.3785024,
+KTRL-100,Who is Socially Present? Gendered Patterns in Online Higher Education: Combining Manual Coding and Social Network Analysis for Equity in Learning,10.1145/3785022.3785023,

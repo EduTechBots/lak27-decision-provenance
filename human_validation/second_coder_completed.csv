@@ -1,0 +1,9 @@
+record_id,success_measure_reported,success_measure_type,success_page,authority_reported,authority_type,authority_page,reversal,reversal_page,stated_or_inferred,time_minutes,non_numeric_time_flag
+LAK27-017,nie ma miary / no measure,,,artykul nie mowi / not reported,,,tak - tylko poprawki / yes - only refinements,6,wprost / stated,27,
+LAK27-045,tak / yes,efekt ksztalcenia / learning outcome,4,tak / yes,interesariusze / stakeholders,5,artykul nie mowi / not reported,6,czesciowo / partly,,
+LAK27-001,tak / yes,efekt ksztalcenia / learning outcome,16,tak / yes,badacze / research team,18,tak - tylko poprawki / yes - only refinements,16,wprost / stated,,non_numeric
+LAK27-003,nie ma miary / no measure,,1,artykul nie mowi / not reported,,,artykul nie mowi / not reported,,,,
+LAK27-006,tak / yes,ocena / grade or score,5,tak / yes,badacze / research team,2,tak - tylko poprawki / yes - only refinements,4,wprost / stated,,
+LAK27-019,tak / yes,zachowanie / clicks or time,3,tak / yes,badacze / research team,2,artykul nie mowi / not reported,6,wniosek / inferred,14,
+LAK27-026,tak / yes,zachowanie / clicks or time,4,tak / yes,badacze / research team,6,artykul nie mowi / not reported,,,,
+LAK27-037,nie ma miary / no measure,,5,tak / yes,z zewnatrz / external factor,2,artykul nie mowi / not reported,,,16,

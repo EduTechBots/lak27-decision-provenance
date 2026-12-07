@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these research materials, cite the associated paper and the final archived repository release."
+title: "When Was the Design Decided? A Provenance Test for Human-Centred Learning Analytics — Reproducibility materials"
+authors:
+  - family-names: "Wróblewska"
+    given-names: Anna
+    affiliation: Warsaw University of Technology
+  - family-names: Kucia
+    given-names: Filip
+    affiliation: Warsaw University of Technology
+version: "8.3"
+type: software

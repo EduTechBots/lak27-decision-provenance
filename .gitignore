@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.cache_korpus/
+.env
+*.key
+corpus/korpus_config.json
+pdfs/
+local_pdfs/
+new_model_runs/
+
+private/
+local_abstracts/
+*.jsonl
+*.xlsx
+!*.example.json

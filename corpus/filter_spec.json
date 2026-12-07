@@ -1,0 +1,24 @@
+{
+  "regex_terms": [
+    "human[- ]cent(?:red|ered)",
+    "participatory design",
+    "participatory",
+    "co[- ]?design",
+    "co[- ]?creat",
+    "value[- ]sensitive",
+    "learner[- ]cent(?:red|ered)",
+    "student[- ]cent(?:red|ered)",
+    "user[- ]cent(?:red|ered)",
+    "stakeholder (?:involve|engage|participat)"
+  ],
+  "case_insensitive": true,
+  "input_order": [
+    "JLA",
+    "LAK"
+  ],
+  "seed": 20260828,
+  "control_sample_n": 100,
+  "harvested": 909,
+  "catalogue_removed": 1,
+  "catalogue_doi": "10.18608/jla"
+}

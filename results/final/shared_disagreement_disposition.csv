@@ -1,0 +1,22 @@
+record_id,variable,original_primary,selected_primary,historical_adjudication,current_disposition
+LAK27-019,C1,nie,nie,racja kodowania pierwotnego,primary
+LAK27-023,C1,nie,nie,racja kodowania pierwotnego,primary
+LAK27-026,C1,nie,nie,racja kodowania pierwotnego,primary
+LAK27-041,C1,nie,nie,racja kodowania pierwotnego,primary
+LAK27-052,C1,nie,nie,racja kodowania pierwotnego,primary
+LAK27-015,C2,nie,nie,racja kodowania pierwotnego,primary
+LAK27-022,C2,nie,nie,racja kodowania pierwotnego,primary
+LAK27-024,C2,nie,nie,racja kodowania pierwotnego,primary
+LAK27-031,C2,nie,nie,racja kodowania pierwotnego,primary
+LAK27-045,C2,nie,nie,racja kodowania pierwotnego,primary
+LAK27-015,C4,nie,nie,racja kodowania pierwotnego,primary
+LAK27-017,C4,nie,nie,niejednoznaczne,ambiguous
+LAK27-022,C4,nie,nie,racja kodowania pierwotnego,primary
+LAK27-032,C4,nie,nie,racja kodowania pierwotnego,primary
+LAK27-033,C4,nie,tak,racja kodowania pierwotnego,models
+LAK27-003,C5_measure_type,NONE,NONE,racja kodowania pierwotnego,primary
+LAK27-010,C5_measure_type,NOT REPORTED,NOT REPORTED,racja kodowania pierwotnego,primary
+LAK27-012,C5_measure_type,NONE,NONE,racja kodowania pierwotnego,primary
+LAK27-022,C5_measure_type,ADMINISTRATIVE,ADMINISTRATIVE,racja kodowania pierwotnego,primary
+LAK27-033,C5_measure_type,NOT REPORTED,NOT REPORTED,racja kodowania pierwotnego,primary
+LAK27-038,C5_measure_type,NONE,NONE,racja kodowania pierwotnego,primary

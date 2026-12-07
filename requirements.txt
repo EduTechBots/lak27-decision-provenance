@@ -1,0 +1,3 @@
+requests>=2.31
+matplotlib>=3.7
+# Optional API replay / local PDF audit: pymupdf>=1.24, openpyxl>=3.1

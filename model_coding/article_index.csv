@@ -1,0 +1,32 @@
+record_id,title,authors_year,venue,doi_or_url
+LAK27-001,Co-Designing a Real-Time Classroom Orchestration Tool to Support Teacher–AI Complementarity,Kenneth Holstein et al. (2019),JLA,10.18608/jla.2019.62.3
+LAK27-002,Contextualizable Learning Analytics Design: A Generic Model and Writing Analytics Evaluations,Antonette Shibani et al. (2019),LAK,10.1145/3303772.3303785
+LAK27-003,Designing in Context: Reaching Beyond Usability in Learning Analytics Dashboard Design,June Ahn et al. (2019),JLA,10.18608/jla.2019.62.5
+LAK27-006,Student Centred Design of a Learning Analytics System,Ed de Quincey et al. (2019),LAK,10.1145/3303772.3303793
+LAK27-007,Towards Value-Sensitive Learning Analytics Design,Bodong Chen & Haiyi Zhu (2019),LAK,10.1145/3303772.3303798
+LAK27-008,Working Together in Learning Analytics Towards the Co-Creation of Value,Mollie Dollinger et al. (2019),JLA,10.18608/jla.2019.62.2
+LAK27-010,Inspiration cards workshops with primary teachers in the early co-design stages of learning analytics,Yvonne Vezzoli et al. (2020),LAK,10.1145/3375462.3375537
+LAK27-011,Involving teachers in learning analytics design: lessons learned from two case studies,Konstantinos Michos et al. (2020),LAK,10.1145/3375462.3375507
+LAK27-012,LA-DECK: a card-based learning analytics co-design tool,Carlos Gerardo Prieto-Alvarez et al. (2020),LAK,10.1145/3375462.3375476
+LAK27-014,Learning-centred translucence: an approach to understand how teachers talk about classroom data,Rita Prestigiacomo et al. (2020),LAK,10.1145/3375462.3375475
+LAK27-015,A Teacher-facing Learning Analytics Dashboard for Process-oriented Feedback in Online Learning,Raphael A. Dourado et al. (2021),LAK,10.1145/3448139.3448187
+LAK27-017,"Co-Designing for Privacy, Transparency, and Trust in K-12 Learning Analytics",June Ahn et al. (2021),LAK,10.1145/3448139.3448145
+LAK27-019,Facilitators First: Building a Tool With Facilitators to Foster a More Collaborative Makerspace Community Through Movement Traces,Léonore V. Guillain & Bertrand Schneider (2021),LAK,10.1145/3448139.3448194
+LAK27-021,An Exploratory Evaluation of a Collaboration Feedback Report,Vanessa Echeverría et al. (2022),LAK,10.1145/3506860.3506890
+LAK27-022,Charting Design Needs and Strategic Approaches for Academic Analytics Systems through Co-Design,Yi-Shan Tsai et al. (2022),LAK,10.1145/3506860.3506939
+LAK27-023,Empowering Teachers with AI: Co-Designing a Learning Analytics Tool for Personalized Instruction in the Science Classroom,Tanya Nazaretsky et al. (2022),LAK,10.1145/3506860.3506861
+LAK27-024,FoLA2 — A Method for Co-creating Learning Analytics–Supported Learning Design,Marcel Schmitz et al. (2022),JLA,10.18608/jla.2022.7643
+LAK27-026,The Question-driven Dashboard: How Can We Design Analytics Interfaces Aligned to Teachers&apos; Inquiry?,Stanislav Pozdniakov et al. (2022),LAK,10.1145/3506860.3506885
+LAK27-031,"Using Teacher Dashboards to Customize Lesson Plans for a Problem-Based, Middle School STEM Curriculum",Nicole Hutchins & Gautam Biswas (2023),LAK,10.1145/3576050.3576100
+LAK27-032,Designing a Human-centred Learning Analytics Dashboard In-use,Riordan Alfredo et al. (2024),JLA,10.18608/jla.2024.8487
+LAK27-033,Epistemic Network Analysis for End-users: Closing the Loop in the Context of Multimodal Analytics for Collaborative Team Learning,Linxuan Zhao et al. (2024),LAK,10.1145/3636555.3636855
+LAK27-035,"Feedback, Control, or Explanations? Supporting Teachers With Steerable Distractor-Generating AI",Maxwell Szymanski et al. (2024),LAK,10.1145/3636555.3636933
+LAK27-037,Needs Analysis of Learning Analytics Dashboard for College Teacher Online Professional Learning in an International Training Initiative for the Global South,Chao Wang et al. (2024),LAK,10.1145/3636555.3636932
+LAK27-038,SLADE: A Method for Designing Human-Centred Learning Analytics Systems,Riordan Alfredo et al. (2024),LAK,10.1145/3636555.3636847
+LAK27-039,Shaping and evaluating a system for affective computing in online higher education using a participatory design and the system usability scale,Krist Shingjergji et al. (2024),LAK,10.1145/3636555.3636893
+LAK27-041,A Participatory Approach to Designing a Student-Facing Dashboard for Online and Distance Education,Christothea Herodotou et al. (2025),JLA,10.18608/jla.2025.8481
+LAK27-045,Evaluating Learning Outcomes Through Curriculum Analytics: Actionable Insights for Curriculum Decision-making: A Design-based research approach to assess learning outcomes in higher education,Mónica Hernández-Campos et al. (2025),LAK,10.1145/3706468.3706518
+LAK27-049,Prescriptive analytics motivating distance learning students to take remedial action: A case study of a student-facing dashboard,Christothea Herodotou et al. (2025),LAK,10.1145/3706468.3706508
+LAK27-051,"VALA/AID: A Method for Rapid, Participatory Value-sensitive Learning Analytics and Artificial Intelligence Design",Luis Pablo Prieto et al. (2025),LAK,10.1145/3706468.3706553
+LAK27-052,Human-Centred Development of Indicators for Self-Service Learning Analytics,Shoeb Joarder & Mohamed Amine Chatti (2026),JLA,10.18608/jla.2026.8921
+LAK27-054,MedSimAI: Simulation and Formative Feedback Generation to Enhance Deliberate Practice in Medical Education,Yann Hicke et al. (2026),LAK,10.1145/3785022.3785092

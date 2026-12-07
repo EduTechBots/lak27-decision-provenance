@@ -1,0 +1,3 @@
+# Rights and availability
+
+The authors make these reproducibility materials available for inspection and verification of the associated research. No general code or data reuse licence has been selected in this package. Rights remain with the applicable rights holders; nothing here grants rights in third-party material or waives statutory exceptions. Bibliographic records carry identifiers and source information. Third-party abstracts, source PDFs and verbatim evidence excerpts are not redistributed. The associated journal article is subject to its own publication licence; this notice does not modify that licence.
